@@ -1,33 +1,26 @@
-Saya ingin menambahkan riwayat pendidikan baru pada bagian **Education** di website Personal Portfolio saya.
+Perbaiki tampilan bagian **University** pada card **Quick Facts** di website portofolio saya berdasarkan screenshot yang diberikan.
 
-### Data Pendidikan
+**Masalah saat ini:**
+Tulisan `University` menempel langsung dengan nilai `Universitas Dinamika (STIKOM Surabaya)`, sehingga keduanya terlihat menyatu dan tidak rapi. Selain itu, teks nama universitas membungkus ke baris kedua dengan posisi yang kurang konsisten.
 
-**2021–2024**
+**Instruksi perbaikan:**
 
-**SMKN 12 Surabaya**
+1. Pisahkan label `University` dan nilai `Universitas Dinamika (STIKOM Surabaya)` agar memiliki jarak yang jelas.
+2. Pertahankan tata letak seperti baris Role, Major, dan Focus, yaitu label berada di sebelah kiri dan nilai berada di sebelah kanan.
+3. Gunakan CSS Flexbox dengan `justify-content: space-between`, `align-items: flex-start`, dan `gap` yang sesuai.
+4. Atur lebar kolom label dan nilai agar teks panjang tidak bertabrakan.
+5. Pastikan teks nama universitas tetap rata kanan (`text-align: right`), termasuk ketika membungkus ke baris kedua.
+6. Buat tampilan responsif agar tetap rapi pada perangkat desktop maupun mobile.
+7. Jika layar terlalu kecil, perbolehkan label dan nilai tersusun secara vertikal dengan jarak yang konsisten.
 
-Program Keahlian: Desain Komunikasi Visual (DKV)
+**Batasan penting:**
+- Jangan mengubah isi teks University.
+- Jangan mengubah baris Role, Major, dan Focus.
+- Jangan mengubah warna, font, ukuran card, border, padding, atau desain keseluruhan Quick Facts.
+- Jangan melakukan redesign pada bagian lain website.
+- Periksa kode HTML dan CSS yang sudah ada terlebih dahulu.
+- Lakukan perubahan seminimal mungkin pada bagian yang bermasalah.
 
-**Deskripsi:**
+**Hasil yang diharapkan:**
 
-Mempelajari prinsip desain komunikasi visual, meliputi desain grafis, tipografi, komposisi visual, fotografi, serta pengolahan media digital. Mengembangkan kemampuan dalam merancang konsep visual dan menghasilkan berbagai karya desain yang komunikatif, kreatif, serta sesuai dengan kebutuhan media publikasi.
-
-### Instruksi Desain
-
-1. Tambahkan pendidikan ini ke dalam section Education yang sudah tersedia.
-2. Gunakan layout timeline atau education card yang konsisten dengan desain website.
-3. Tampilkan periode pendidikan, nama sekolah, program keahlian, dan deskripsi.
-4. Gunakan tipografi yang membedakan nama institusi dengan program keahlian.
-5. Pertahankan warna, spacing, typography, dan gaya visual yang sudah diterapkan.
-6. Pastikan tampilannya responsif pada desktop, tablet, dan mobile.
-7. Urutkan riwayat pendidikan dari yang terbaru ke terlama jika terdapat lebih dari satu entri.
-8. Jangan mengubah section lain seperti Home, About, Skills, Projects, Experience, dan Contact.
-
-### Ketentuan Teknis
-
-- Gunakan HTML, CSS, dan JavaScript sesuai struktur proyek yang sudah ada.
-- Jangan mengganti framework atau menambahkan library baru.
-- Pertahankan struktur kode dan penamaan class yang sudah digunakan.
-- Jika perlu mengubah CSS, pastikan perubahan hanya memengaruhi section Education.
-
-**Target akhir:** Riwayat pendidikan SMKN 12 Surabaya ditampilkan secara profesional dan mampu menunjukkan dasar kemampuan desain visual yang menjadi nilai tambah dalam perjalanan pengembangan karier di bidang Software Development.
+Bagian University memiliki tampilan yang rapi, label berada di sebelah kiri, nama universitas berada di sebelah kanan, dan teks panjang dapat membungkus secara natural tanpa bertabrakan dengan label. Desainnya harus tetap konsisten dengan tiga baris Quick Facts lainnya.

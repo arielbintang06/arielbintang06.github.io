@@ -339,6 +339,8 @@ ul {
 .about-card li {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
   padding: 0.75rem 0;
   border-bottom: 1px solid var(--border);
   font-size: 0.95rem;
@@ -350,11 +352,14 @@ ul {
 
 .about-card span {
   color: var(--text-muted);
+  flex-shrink: 0;
 }
 
 .about-card strong {
   color: var(--white);
   font-weight: 600;
+  text-align: right;
+  min-width: 0;
 }
 
 /* ---------- Skills ---------- */
@@ -717,5 +722,11 @@ ul {
   .btn {
     width: 100%;
     text-align: center;
+  }
+
+  .about-card li:nth-child(3) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
   }
 }
